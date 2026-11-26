@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="265" viewBox="0 0 1200 265" role="img" aria-labelledby="title">
 <title id="title">Selected work: QuickClip321. Free, open-source Windows downloader. Explore project.</title>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#171a2e"/><stop offset="1" stop-color="#0d101e"/></linearGradient><clipPath id="frame"><rect width="1200" height="265" rx="14"/></clipPath></defs>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#171a2e"/><stop offset="1" stop-color="#0d101e"/></linearGradient><clipPath id="frame"><rect width="1200" height="265" rx="14"/></clipPath><linearGradient id="chrome" x1="0" y1="0" x2="0.1" y2="1"><stop stop-color="#edfaff"/><stop offset=".32" stop-color="#b9d5ff"/><stop offset=".48" stop-color="#f1faff"/><stop offset=".51" stop-color="#6a91dc"/><stop offset=".76" stop-color="#9ac0f5"/><stop offset="1" stop-color="#d6eeff"/></linearGradient></defs>
 <g clip-path="url(#frame)">
  <rect width="1200" height="265" fill="url(#bg)"/>
  <path d="M974 0L1200 226M1030 0L1200 170M920 0L1185 265" fill="none" stroke="#4778ff" stroke-opacity=".15"/>
@@ -10,7 +10,7 @@
  <text x="222" y="127" font-size="55" font-weight="900" letter-spacing="-2" font-family="Arial Black,Arial,sans-serif" fill="#eef1ff">QuickClip321</text>
  <text x="225" y="168" font-family="Arial,sans-serif" font-size="23" fill="#bec5db">Free, open-source video &amp; audio downloader for Windows.</text>
  <text x="225" y="202" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#a6a7ee">Copy. Shortcut. Done.</text>
- <rect x="920" y="100" width="228" height="65" rx="10" fill="#8ab9ff"/>
+ <rect x="920" y="100" width="228" height="65" rx="10" fill="url(#chrome)" stroke="#a1c4fc" stroke-width=".8"/>
  <text x="947" y="140" font-family="Arial,sans-serif" font-size="21" font-weight="800" fill="#0a1122">View project</text>
  <path d="M1109 123h17v17m0-17-18 18" stroke="#0a1122" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 </g><rect x=".5" y=".5" width="1199" height="264" rx="14" fill="none" stroke="#353c5c"/>
