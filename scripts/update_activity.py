@@ -92,20 +92,21 @@ def render(days, repos, stars):
     colors = ["#293630", "#3f6653", "#79a573", "#b8d579", "#e6efad"]
     step = 20
     left = (1200 - weeks * step) // 2
-    top = 139
+    top = 179
     parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title">',
+        '<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title">',
         '<title id="title">Public GitHub activity and repository statistics</title>',
         '<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1e2823"/><stop offset="1" stop-color="#121a17"/></linearGradient>',
         '<linearGradient id="scan"><stop stop-color="#e7efad" stop-opacity="0"/><stop offset=".5" stop-color="#e7efad" stop-opacity=".18"/><stop offset="1" stop-color="#e7efad" stop-opacity="0"/></linearGradient>',
-        '<clipPath id="graph"><rect x="0" y="139" width="1200" height="118"/></clipPath>',
+        '<clipPath id="graph"><rect x="0" y="179" width="1200" height="118"/></clipPath>',
         '<style>.scan{animation:sweep 9s ease-in-out 2;transform:translateX(-150px)}@keyframes sweep{0%,25%{transform:translateX(-150px)}75%,100%{transform:translateX(1300px)}}@media(prefers-reduced-motion:reduce){.scan{animation:none;opacity:0}}</style></defs>',
-        '<rect x=".5" y=".5" width="1199" height="309" rx="13" fill="url(#bg)" stroke="#536054"/>',
-        '<path d="M55 104H1145" stroke="#526659" stroke-opacity=".55"/>',
+        '<rect x=".5" y=".5" width="1199" height="349" rx="14" fill="url(#bg)" stroke="#536054"/>',
+        '<text x="55" y="35" font-family="Consolas,monospace" font-size="18" font-weight="700" letter-spacing="2" fill="#b9ef53">03 / ACTIVITY</text>',
+        '<path d="M55 144H1145" stroke="#526659" stroke-opacity=".55"/>',
     ]
     for x, label, value in [(55, first_label, first_value), (470, "PUBLIC REPOS", repos), (855, "TOTAL STARS", stars)]:
-        parts.append(f'<text x="{x}" y="41" font-family="Consolas,monospace" font-size="14" letter-spacing="1.2" fill="#b2c1af">{label}</text>')
-        parts.append(f'<text x="{x}" y="84" font-family="Arial Black,Arial,sans-serif" font-size="40" font-weight="800" fill="#eff0da">{value:,}</text>')
+        parts.append(f'<text x="{x}" y="81" font-family="Consolas,monospace" font-size="14" letter-spacing="1.2" fill="#b2c1af">{label}</text>')
+        parts.append(f'<text x="{x}" y="124" font-family="Arial Black,Arial,sans-serif" font-size="40" font-weight="800" fill="#eff0da">{value:,}</text>')
     month = None
     for i in range(weeks):
         week = sunday + dt.timedelta(weeks=i)
@@ -113,19 +114,19 @@ def render(days, repos, stars):
         if month_date.month != month:
             month = month_date.month
             if i < weeks - 1:
-                parts.append(f'<text x="{left+i*step}" y="128" font-family="Arial,sans-serif" font-size="13" fill="#aebdad">{month_date:%b}</text>')
+                parts.append(f'<text x="{left+i*step}" y="168" font-family="Arial,sans-serif" font-size="13" fill="#aebdad">{month_date:%b}</text>')
     for date, (level, count) in sorted(days.items()):
         offset = (date - sunday).days
         x = left + offset // 7 * step
         y = top + offset % 7 * 17
         label = f"{date.isoformat()}: {count} contributions" if count is not None else f"{date.isoformat()}: activity level {level}"
         parts.append(f'<rect x="{x}" y="{y}" width="16" height="14" rx="2" fill="{colors[level]}"><title>{html.escape(label)}</title></rect>')
-    parts.append('<g clip-path="url(#graph)" pointer-events="none"><rect class="scan" x="0" y="139" width="105" height="118" fill="url(#scan)"/></g>')
-    parts.append(f'<text x="{left}" y="287" font-family="Arial,sans-serif" font-size="13" fill="#aebdad">{start:%d %b %Y} – {end:%d %b %Y}</text>')
-    parts.append('<text x="925" y="287" font-family="Arial,sans-serif" font-size="12" fill="#aebdad">Less</text>')
+    parts.append('<g clip-path="url(#graph)" pointer-events="none"><rect class="scan" x="0" y="179" width="105" height="118" fill="url(#scan)"/></g>')
+    parts.append(f'<text x="{left}" y="327" font-family="Arial,sans-serif" font-size="13" fill="#aebdad">{start:%d %b %Y} – {end:%d %b %Y}</text>')
+    parts.append('<text x="925" y="327" font-family="Arial,sans-serif" font-size="12" fill="#aebdad">Less</text>')
     for i, color in enumerate(colors):
-        parts.append(f'<rect x="{961+i*23}" y="275" width="17" height="14" rx="2" fill="{color}"/>')
-    parts.append('<text x="1082" y="287" font-family="Arial,sans-serif" font-size="12" fill="#aebdad">More</text></svg>')
+        parts.append(f'<rect x="{961+i*23}" y="315" width="17" height="14" rx="2" fill="{color}"/>')
+    parts.append('<text x="1082" y="327" font-family="Arial,sans-serif" font-size="12" fill="#aebdad">More</text></svg>')
     print(f"Calendar: {len(days)} days, {first_label.lower()}: {first_value}, public repos: {repos}, total stars: {stars}")
     return "\n".join(parts) + "\n"
 
