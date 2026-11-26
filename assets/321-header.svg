@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title">
+<title id="title">321 — Tuna321. Build what's missing.</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#202722"/><stop offset=".60" stop-color="#151a17"/><stop offset="1" stop-color="#101614"/></linearGradient>
+  <radialGradient id="vinyl"><stop stop-color="#344740"/><stop offset=".38" stop-color="#20352f"/><stop offset=".42" stop-color="#263b34"/><stop offset="1" stop-color="#161d1a"/></radialGradient>
+  <linearGradient id="rim" x2=".8" y2="1"><stop stop-color="#b8e76d"/><stop offset=".42" stop-color="#6e9c8e"/><stop offset=".75" stop-color="#bb886a"/><stop offset="1" stop-color="#263b34"/></linearGradient>
+  <linearGradient id="ink" x2="1" y2="1"><stop stop-color="#fff6de"/><stop offset=".65" stop-color="#e8e7d4"/><stop offset="1" stop-color="#afc1a7"/></linearGradient>
+  <pattern id="grain" width="17" height="19" patternUnits="userSpaceOnUse"><path d="M2 4h1m9 2h1m-6 9h1m9 2h1" stroke="#e3e6d5" opacity=".13" stroke-width=".6"/></pattern>
+  <clipPath id="frame"><rect x="0" y="0" width="1200" height="340" rx="13"/></clipPath>
+  <clipPath id="word"><text x="50" y="254" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="235" textLength="496" lengthAdjust="spacingAndGlyphs">321</text></clipPath>
+  <linearGradient id="shine"><stop stop-color="#b9ef53" stop-opacity="0"/><stop offset=".5" stop-color="#f8ffbf" stop-opacity=".52"/><stop offset="1" stop-color="#b9ef53" stop-opacity="0"/></linearGradient>
+  <style>
+    .sheen{animation:glint 7s ease-in-out 3;transform:translateX(-240px)}
+    @keyframes glint{0%,38%{transform:translateX(-240px)}64%,100%{transform:translateX(760px)}}
+    @media(prefers-reduced-motion:reduce){.sheen{animation:none;opacity:0}}
+  </style>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <circle cx="1100" cy="180" r="303" fill="url(#vinyl)" stroke="#657f70" stroke-opacity=".22"/>
+  <g fill="none" stroke="#7a9b89" stroke-opacity=".13">
+    <circle cx="1100" cy="180" r="284"/><circle cx="1100" cy="180" r="276"/><circle cx="1100" cy="180" r="259"/><circle cx="1100" cy="180" r="247"/><circle cx="1100" cy="180" r="221"/><circle cx="1100" cy="180" r="211"/><circle cx="1100" cy="180" r="191"/><circle cx="1100" cy="180" r="162"/><circle cx="1100" cy="180" r="149"/><circle cx="1100" cy="180" r="115"/>
+  </g>
+  <circle cx="1100" cy="180" r="75" fill="#22332d" stroke="url(#rim)" stroke-width="2" stroke-opacity=".64"/>
+  <circle cx="1100" cy="180" r="4" fill="#d2c99b" opacity=".7"/>
+  <path d="M0 298L1200 311V340H0Z" fill="#111814" opacity=".5"/>
+  <rect width="1200" height="340" fill="url(#grain)" opacity=".65"/>
+  <path d="M52 54H103" stroke="#b9ef53" stroke-width="4" stroke-linecap="round"/>
+  <text x="50" y="254" font-family="Arial Black,Arial,sans-serif" font-size="235" font-weight="900" textLength="496" lengthAdjust="spacingAndGlyphs" fill="#0c140f" opacity=".7" transform="translate(5 6)">321</text>
+  <text x="50" y="254" font-family="Arial Black,Arial,sans-serif" font-size="235" font-weight="900" textLength="496" lengthAdjust="spacingAndGlyphs" fill="url(#ink)">321</text>
+  <g clip-path="url(#word)"><path class="sheen" d="M-100 0H12L-96 340H-208Z" fill="url(#shine)"/></g>
+  <path d="M594 92V251" stroke="#a6b5a4" stroke-opacity=".27"/>
+  <text x="634" y="120" font-family="Consolas,monospace" font-weight="700" font-size="19" letter-spacing="3" fill="#b9ef53">TUNA321</text>
+  <g font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="50" letter-spacing="-2" fill="#f3efdf">
+    <text x="630" y="181">BUILD WHAT'S</text><text x="630" y="237">MISSING.</text>
+  </g>
+  <path d="M634 257h46" stroke="#b9ef53" stroke-width="3" stroke-linecap="round"/>
+  <!-- Hidden 3-2-1 groove marks, purely decorative. -->
+  <g fill="#c8b08d" opacity=".24"><circle cx="1120" cy="233" r="2"/><circle cx="1128" cy="233" r="2"/><circle cx="1136" cy="233" r="2"/><circle cx="1124" cy="241" r="2"/><circle cx="1132" cy="241" r="2"/><circle cx="1128" cy="249" r="2"/></g>
+</g>
+<rect x=".5" y=".5" width="1199" height="339" rx="13" fill="none" stroke="#536054" stroke-opacity=".7"/>
+</svg>
